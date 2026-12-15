@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Abdullah 👋
 
-<!--
-**abdullahAabu-kuffa/abdullahAabu-kuffa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Full Stack & Cross-Platform Mobile Developer**
+📍 Asyut, Egypt · Assiut University
 
-Here are some ideas to get you started:
+I build web apps with React and Next.js, backends with Node.js, and mobile apps with Flutter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+- **Frontend:** TypeScript, JavaScript, Next.js, React, Redux Toolkit, Tailwind CSS
+- **Mobile:** Flutter, Dart, React Native
+- **Backend:** Node.js, Firebase, MySQL
+- **Problem solving:** C++ ([Codeforces](https://codeforces.com/profile/_Abu-kuffa))
+
+## Featured projects
+- [Employee Management System](https://github.com/abdullahAabu-kuffa/employee-management-system): dashboard with search, filtering and pagination (Next.js, TypeScript)
+- [FireNode Blog](https://github.com/abdullahAabu-kuffa/FireNode-Blog): blog API with JWT auth and user roles (Node.js, Firestore)
+- [Movie App](https://github.com/abdullahAabu-kuffa/Movie-app): browse movies from The Movie DB (Flutter)
+- [Urban Jungle](https://urban-jungle-co.vercel.app/): e-commerce website
