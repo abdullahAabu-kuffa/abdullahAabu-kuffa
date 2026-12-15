@@ -6,10 +6,15 @@
 I build web apps with React and Next.js, backends with Node.js, and mobile apps with Flutter.
 
 ## Tech stack
-- **Frontend:** TypeScript, JavaScript, Next.js, React, Redux Toolkit, Tailwind CSS
-- **Mobile:** Flutter, Dart, React Native
-- **Backend:** Node.js, Firebase, MySQL
-- **Problem solving:** C++ ([Codeforces](https://codeforces.com/profile/_Abu-kuffa))
+- **Languages:** TypeScript, JavaScript (ES6), Dart, C++, Java, C#, Python, SQL
+- **Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS, Material UI, Bootstrap, SASS, jQuery, HTML5, CSS3
+- **Mobile:** Flutter (BLoC/Cubit), React Native
+- **Backend:** Node.js, Express, REST APIs, JWT authentication
+- **Databases & cloud:** MySQL, Firebase, Firestore
+- **Testing:** Jest, Jasmine, Mocha, Chai
+- **Practices:** SOLID, design patterns, MVVM, UML, Agile
+- **Tools:** Git, GitHub, Netlify
+- **Problem solving:** Data structures & algorithms, ICPC ECPC 2022 qualifications ([Codeforces](https://codeforces.com/profile/_Abu-kuffa))
 
 ## Featured projects
 - [Dental Lab App](https://github.com/Ionia-stack/dental_lab_app): mobile app for dental lab orders, with Arabic and English support (Flutter)
